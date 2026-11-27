@@ -20,7 +20,7 @@ class solution{
             //find the number 
             int number = target-nums[i];
             //check if the required number was already visited
-            if(mpp.find(number)!=mp.end()){
+            if(mp.find(number) != mp.end()){
                 //return the index of the number and current index
                 return {mp[number],i};
             }
@@ -34,10 +34,7 @@ class solution{
 
 int main(){
     solution sol:
-    //number of test cases 
-    int t;
-    cin>> t;
-    while(t--){
+    
         int n,target;
         cin>>n>>target;
 
@@ -50,6 +47,6 @@ int main(){
         vector<int> ans = sol.twoSum(nums,target);
         //pprint resulting indices
         cout<<"["<<ans[0]<<","<<ans[1]<<"]\n";
-    }
+    
     return 0;
 }
