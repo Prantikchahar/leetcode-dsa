@@ -28,7 +28,7 @@ Now ,
         while(left<right){
             //calculate sum at both pointers
             int sum = nums[left]+nums[right];
-            if(sum==taget){
+            if(sum==target){
                 //return 1 based indices as asked 
                 return {left+1,right+1}; 
             } else if(sum<target){
@@ -44,7 +44,7 @@ Now ,
  };
 
  int main(){
-    solution sol:
+    solution sol;
     vector<int> nums = {2,7,11,15};
     int target = 9;
     vector<int> ans = sol.twoSum(nums,target);
