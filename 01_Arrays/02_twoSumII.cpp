@@ -51,3 +51,4 @@ Now ,
     cout<<"indices : ["<<ans[0] <<","<<ans[1]<<"]";
     return 0;
  }
+>>>>>>> ed21c2e6bce9d4868b52385d582af7a70c2a7a2a
